@@ -93,7 +93,7 @@ Grab the latest packaged build from the
 > Firefox users: download `enclave-<version>-firefox.zip` instead and load it via
 > `about:debugging` → **This Firefox** → **Load Temporary Add-on**.
 
-Enclave isn't on the Chrome Web Store yet, so it installs as an unpacked extension — that's expected.
+Enclave is on the [Chrome Web Store](https://chromewebstore.google.com/detail/efhckfeohnnbgpfkbooemfpnfjpeojlo). The steps below are for running it from source as an unpacked extension.
 
 ## Build from source
 
